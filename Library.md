@@ -2,7 +2,36 @@
 
 ## Deep Learning
 ### 1. Kakao Developers API
-> * PostureAPI
+> * PostureAPI<br>The coordinates of the waist and ankle in the image are obtained through the API and the distance between the waist and ankle is calculated.
+
+To analyze image
+```
+import os
+import requests
+
+APP_KEY = '{REST_API_KEY}'
+VIDEO_FILE_PATH = '$file_path'
+
+session = requests.Session()
+session.headers.update({'Authorization': 'KakaoAK ' + APP_KEY})
+
+assert os.path.getsize(VIDEO_FILE_PATH) < 5e7
+with open(VIDEO_FILE_PATH, 'rb') as f:
+    response = session.post('https://cv-api.kakaobrain.com/pose/job', files=[('file', f)])
+    print(response.status_code, response.json())
+    job_id = response.json()['job_id']
+```
+Result
+```
+import requests
+APP_KEY = '{REST_API_KEY}'
+session = requests.Session()
+session.headers.update({'Authorization': 'KakaoAK ' + APP_KEY})
+response = session.get('https://cv-api.kakaobrain.com/pose/job/' + job_id)
+print(response.status_code, response.json())
+```
+
+
 
 ### 2. scikit-Learn
 > * NN Model : MLPRegressor
