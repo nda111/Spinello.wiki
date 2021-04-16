@@ -1,4 +1,4 @@
-## Ⅰ. [Prologue](https://github.com/nda111/Untitled/wiki/Prologue)
+## Ⅰ. [Prologue](https://github.com/nda111/Untitled/wiki/Introductuion)
 ### A. Project title
 ### B. Project Description
 ### C. Collaborators
