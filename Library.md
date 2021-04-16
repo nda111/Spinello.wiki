@@ -1,4 +1,19 @@
 # Library 
+
+## Deep Learning
+### 1. Kakao Developers API
+> * PostureAPI
+
+### 2. scikit-Learn
+> * NN Model : MLPRegressor
+> * Optimizer : Quasi-Newton
+
+### 3. pandas
+
+
+
+***
+
 ## Android
 ### 1. Lottie for Android
 
@@ -53,5 +68,3 @@ dependencies {
 }
 
 ```
-
-***
