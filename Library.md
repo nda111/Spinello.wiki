@@ -20,6 +20,7 @@ with open(VIDEO_FILE_PATH, 'rb') as f:
     response = session.post('https://cv-api.kakaobrain.com/pose/job', files=[('file', f)])
     print(response.status_code, response.json())
     job_id = response.json()['job_id']
+
 ```
 Result
 ```
@@ -29,6 +30,7 @@ session = requests.Session()
 session.headers.update({'Authorization': 'KakaoAK ' + APP_KEY})
 response = session.get('https://cv-api.kakaobrain.com/pose/job/' + job_id)
 print(response.status_code, response.json())
+
 ```
 
 
