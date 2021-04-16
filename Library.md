@@ -47,6 +47,7 @@ print(response.status_code, response.json())
 
 ## Android
 ### 1. Lottie for Android
+> Splash Screen
 
 <img src="https://user-images.githubusercontent.com/63714074/114972602-bfdcf780-9eb9-11eb-8830-6657fc9f7204.gif" width="250" height="250"/>
 
@@ -63,6 +64,7 @@ Used Lottie version is:   ![Generic badge](https://img.shields.io/badge/version-
 
 
 ### 2. Firebase for Android
+> Sign up & Login
 
 add the dependency to your project `build.gradle` file:
 ```
