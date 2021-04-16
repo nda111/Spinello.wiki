@@ -1,5 +1,6 @@
 # Library 
-### Lottie for Android
+## Android
+### 1. Lottie for Android
 
 <img src="https://user-images.githubusercontent.com/63714074/114972602-bfdcf780-9eb9-11eb-8830-6657fc9f7204.gif" width="250" height="250"/>
 
@@ -13,5 +14,44 @@ dependencies {
 ```
 
 Used Lottie version is:   ![Generic badge](https://img.shields.io/badge/version-3.4.2-blue.svg)
+
+
+### 2. Firebase for Android
+
+add the dependency to your project `build.gradle` file:
+```
+buildscript {
+
+  repositories {
+    google()  // Google's Maven repository
+  }
+
+  dependencies {
+    classpath 'com.google.gms:google-services:4.3.5'  // Google Services plugin
+  }
+}
+
+allprojects {
+  repositories {
+    google() 
+  }
+}
+```
+add the dependency to your project `app/build.gradle` file:
+```
+apply plugin: 'com.google.gms.google-services'  // Google Services plugin
+
+android {
+  // ...
+}
+
+dependencies {
+  implementation platform('com.google.firebase:firebase-bom:26.7.0')
+  implementation 'com.google.firebase:firebase-analytics'
+  implementation 'com.google.firebase:firebase-auth'
+  implementation 'com.google.firebase:firebase-firestore'
+}
+
+```
 
 ***
