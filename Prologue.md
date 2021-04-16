@@ -2,8 +2,8 @@
 > Spinello
 
 ## Motivation
-> Many modern people's posture are ruined by long sedentary lifestyles and disproportionate lifestyles.
-> This repetition of the wrong posture causes the cervical spine, spine, and pelvis to be twisted, resulting in diseases such as scoliosis, turtleneck, straight neck, and pelvic stenosis.
+> Many modern people's posture are ruined by long sedentary lifestyles and disproportionate lifestyles.<br>
+> This repetition of the wrong posture causes the cervical spine, spine, and pelvis to be twisted, resulting in diseases such as scoliosis, turtleneck, straight neck, and pelvic stenosis.<br>
 > To prevent this situation, we planned to develop a healthcare system to help correct the posture by predicting it in real time.
 
 ## Solution
