@@ -35,9 +35,10 @@ print(response.status_code, response.json())
 
 
 
-### 2. scikit-Learn
-> * NN Model : MLPRegressor
-> * Optimizer : Quasi-Newton
+### 2. PyTorch
+> * torch.nn.Linear
+> * torch.nn.Module
+> * torch.optim.Adam
 
 ### 3. pandas
 
