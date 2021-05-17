@@ -30,10 +30,10 @@ Every other weeks in Wednesday
 
 ## Ⅳ. Presentation
 ### 2020-1
-<iframe width="560" height="315" src="https://www.youtube.com/embed/b6FOZbdZ-Og" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Video Label](http://img.youtube.com/vi/b6FOZbdZ-Og/0.jpg)](https://youtu.be/b6FOZbdZ-Og?t=0s)
 
 ### 2020-2
-<iframe width="560" height="315" src="https://www.youtube.com/embed/CVCkwgT7IOs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Video Label](http://img.youtube.com/vi/CVCkwgT7IOs/0.jpg)](https://youtu.be/CVCkwgT7IOs?t=0s)
 <br>
 
 ## Ⅴ. Epilogue
